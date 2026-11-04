@@ -1,35 +1,35 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="seek-shao — 把 HR 的活，写成能跑的东西" width="100%">
+  <img src="assets/banner.svg" alt="seek-shao — turning HR work into tools that run" width="100%">
 </div>
 
 <br>
 
-**邵** · HR 从业者，也是写工具的人。
+**Shao** — HR by trade, toolmaker by necessity.
 
-白天处理台账、分工表、花名册；晚上把这些活写成能跑的东西。
-做这些不是因为好玩，是因为市面上的 HR 软件回答不了一个问题——
-**这个数字，是按谁的口径算出来的。**
+By day I deal with headcount ledgers, role-mapping spreadsheets and roster files. By night
+I turn that work into things that actually run — not because it's fun, but because the HR
+software I can buy can't answer one question: **whose definition is this number using?**
 
-在北京。周末骑 100 公里，用功率数据管自己，跟管人力指标一个逻辑：
-先定口径，再看数。
+Based in Beijing. Most weekends I ride 100 km, and I manage myself with power data the same
+way I manage HR metrics: fix the definition first, then trust the number.
 
 ---
 
-## 选几个仓库看
+## Selected repos
 
-| 仓库 | 是什么 | 结果 |
+| Repo | What it is | What you get |
 |:--|:--|:--|
-| **[hr-role-mapping](https://github.com/111seek/hr-role-mapping)** | 部门分工表 → 能直接拿去开会的单文件网页 | 零依赖 80–130 KB · 520px 竖屏不溢出 · 每个数字能回原表指到某一行 |
-| **[hr-workbench](https://github.com/111seek/hr-workbench)** | 职能团队的多租户 AI 工作台 | 客户侧与后台两套账号完全不通 · 每条线 12 位专家共 179 个技能 · 无 Docker 无 Redis |
-| **[coros-review](https://github.com/111seek/coros-review)** | 高驰训练数据复盘 CLI | 纯 Node ESM 零依赖 · 不含凭据不含上游代码 · daily / activity / week 三条命令 |
-| **[bike-data](https://github.com/111seek/bike-data)** | 中文公路车滚阻与车架重量库 | 182 款轮胎 + 49 款车架 · 214 个预渲染页面 · 可搜索筛选并排对比 |
-| **[blogger-portfolio](https://github.com/111seek/blogger-portfolio)** | 博主账号数据 → 面试能直接投的作品集 | 图片全 base64 内嵌 · 一个 HTML 发过去就能开 · 核心与平台无关 |
+| **[hr-role-mapping](https://github.com/111seek/hr-role-mapping)** | Department role spreadsheet → a single-file page you can take straight into a meeting | Zero deps, 80–130 KB · no horizontal overflow at 520 px · every number cites the source row |
+| **[hr-workbench](https://github.com/111seek/hr-workbench)** | Multi-tenant AI workbench for HR, Finance, Legal and Admin | Customer and admin consoles fully isolated · 12 experts and 179 skills per line · no Docker, no Redis |
+| **[coros-review](https://github.com/111seek/coros-review)** | A CLI for reviewing COROS training data | Pure Node ESM, zero runtime deps · no credentials, no upstream code · three commands: daily / activity / week |
+| **[bike-data](https://github.com/111seek/bike-data)** | Road-tyre rolling resistance and frame weights, in Chinese | 182 tyres + 49 frames · 214 pre-rendered pages · search, filter, compare side by side |
+| **[blogger-portfolio](https://github.com/111seek/blogger-portfolio)** | Creator account data → a single-file portfolio you can send to an interviewer | Images inlined as base64 · one HTML file that opens anywhere · platform-agnostic core |
 
-> 两个能直接点开的：**[hr-role-mapping](https://111seek.github.io/hr-role-mapping/)** ｜ **[blogger-portfolio](https://111seek.github.io/blogger-portfolio/)**
+> Two you can open right now: **[hr-role-mapping](https://111seek.github.io/hr-role-mapping/)** · **[blogger-portfolio](https://111seek.github.io/blogger-portfolio/)**
 >
-> 还有一个不严肃的：[dsh-splash](https://github.com/111seek/dsh-splash) —— 给 DeepSeek Harness 写的开机动画，110 KB 单文件，9.2 秒。
+> And one that isn't serious: [dsh-splash](https://github.com/111seek/dsh-splash) — a boot animation for DeepSeek Harness. One file, 110 KB, 9.2 seconds.
 
-## 手里的东西
+## What I work with
 
 <p>
   <img src="https://img.shields.io/static/v1?label=&message=TypeScript&color=1b201c&labelColor=0b0d0c&style=flat-square&logo=typescript&logoColor=d6ff64" alt="TypeScript">
@@ -44,7 +44,7 @@
 ---
 
 <div align="center">
-  <sub>北京 · 周末 100 km · 静息心率 49 · 2027 年目标 FTP 270 W</sub>
+  <sub>Beijing · 100 km on weekends · resting HR 49 · 2027 goal: FTP 270 W</sub>
   <br><br>
-  <sub>有问题直接开 issue，比邮件快。</sub>
+  <sub>Open an issue — it's faster than email.</sub>
 </div>
