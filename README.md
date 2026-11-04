@@ -15,14 +15,6 @@
 
 ---
 
-## 现在在做的
-
-| 方向 | 做什么 | 做成什么样 |
-|:--|:--|:--|
-| **HR 数据工具** | 台账、分工表、花名册 → 能直接拿去开会的东西 | 单文件 HTML，零依赖，微信发过去就能看 |
-| **职能 AI 工作台** | HR / 财务 / 法务 / 行政四条线的多租户工作台 | Next.js 16 + SQLite，一台机器一个文件跑起来 |
-| **骑行数据** | COROS 训练复盘、公路车滚阻库 | MCP 拿数，纯 Node ESM，零运行时依赖 |
-
 ## 选几个仓库看
 
 | 仓库 | 是什么 | 结果 |
@@ -48,12 +40,6 @@
   <img src="https://img.shields.io/static/v1?label=&message=Python&color=1b201c&labelColor=0b0d0c&style=flat-square&logo=python&logoColor=d6ff64" alt="Python">
   <img src="https://img.shields.io/static/v1?label=&message=SQLite&color=1b201c&labelColor=0b0d0c&style=flat-square&logo=sqlite&logoColor=d6ff64" alt="SQLite">
 </p>
-
-## 几条规矩
-
-- **口径写死** —— 任何派生数字都注明前提。同一个数在不同口径下，不是同一个数。
-- **数字可溯源** —— 报告里每个数都能点开，看到是哪些行、按什么规则算出来的。
-- **单文件交付** —— 能双击打开的就不发链接，能发一个文件的就不发一个站。
 
 ---
 
