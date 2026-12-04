@@ -19,6 +19,14 @@ way I manage HR metrics.
 
 ---
 
+## The shelf
+
+<a href="https://seekss.icu/"><img src="assets/seekss-home.jpg" alt="seekss.icu — my projects, arranged as 3D folders on a light blue desk" width="100%"></a>
+
+<p align="center"><sub><b><a href="https://seekss.icu/">seekss.icu</a></b> — the projects below, arranged as folders you can open. Hover a folder to pull its cards out, click a card to land on the repo.</sub></p>
+
+---
+
 ## Selected repos
 
 | Repo | What it is | What you get |
